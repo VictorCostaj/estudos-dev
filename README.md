@@ -6,3 +6,6 @@
 | [CRUD Cadastro Clientes](https://github.com/VictorCostaj/crud_cadastro_clientes) | Sistema de cadastro |
 | [Seal World](https://github.com/VictorCostaj/seal-world) | Site |
 |[Carros](https://github.com/VictorCostaj/pagina-carros) | Site |
+|[Academia](https://github.com/VictorCostaj/site-academia) | Site |
+
+
